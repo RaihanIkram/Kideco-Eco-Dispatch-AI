@@ -1,0 +1,56 @@
+{
+  "dataset_path": "d:\\KidecoDispatchAI\\data\\final\\training_master_augmented.csv",
+  "rows": 12000,
+  "columns": 36,
+  "final_features": [
+    "truck_id",
+    "truck_class",
+    "simulation_day",
+    "hour_of_day",
+    "is_day_shift",
+    "temperature_c",
+    "humidity_pct",
+    "rainfall_mm",
+    "wind_speed_mps",
+    "weather_code",
+    "weather_condition",
+    "road_wet_flag",
+    "road_length_m",
+    "speed_limit_kmh",
+    "elevation_gain_m",
+    "terrain_grade_pct",
+    "rolling_resistance",
+    "terrain_risk_score",
+    "delay_risk_score",
+    "queue_ratio",
+    "haul_ratio"
+  ],
+  "constant_columns_removed": [
+    "route_road_id",
+    "route_from",
+    "route_to",
+    "road_type",
+    "weather_alert_flag",
+    "haul_road_flag",
+    "road_grade_pct",
+    "road_risk_score",
+    "intersection_flag",
+    "terrain_difficulty"
+  ],
+  "metadata_columns_removed": [
+    "sample_id",
+    "row_origin",
+    "synthetic_flag"
+  ],
+  "target_classification": "congestion_label",
+  "target_regression": "travel_time_sec",
+  "classification_metrics": {
+    "accuracy": 0.99625,
+    "f1_macro": 0.9962515488500276
+  },
+  "regression_metrics": {
+    "mae": 0.25477068768469624,
+    "rmse": 0.3167521092777235,
+    "r2": 0.9493470163145523
+  }
+}

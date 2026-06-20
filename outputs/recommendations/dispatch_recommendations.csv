@@ -1,0 +1,4 @@
+truck_id,route_id,route_name,predicted_congestion,predicted_travel_time_sec,weather_risk,terrain_risk,dispatch_score,risk_level,dispatch_action,route_rank,dispatch_id,dispatch_status,recommended_route
+OfficalTruck7,Route B,Route B - Jalur Alternatif,0,28.65498267791393,0.246,0.508,69.95,MEDIUM,Proceed With Caution,1,DISP-20260617204626,SENT,Route B
+OfficalTruck7,Route C,Route C - Jalur Cadangan,2,28.621873652119366,0.248,0.529,31.59,CRITICAL,Proceed With Caution,2,DISP-20260617204626,SENT,Route B
+OfficalTruck7,Route A,Route A - Jalur Utama,2,28.614354568731223,0.261,0.555,28.49,CRITICAL,Proceed With Caution,3,DISP-20260617204626,SENT,Route B

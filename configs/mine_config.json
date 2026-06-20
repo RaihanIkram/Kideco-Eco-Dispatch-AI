@@ -1,0 +1,122 @@
+{
+  "mine": {
+    "name": "NorthPitMine"
+  },
+
+  "dispatcher": {
+    "type": ["NaiveDispatcher"]
+  },
+
+  "sim_time": 200000,
+
+  "charging_site": {
+    "name": "NorthPitMineChargingSite",
+    "position": [0, 0],
+
+    "trucks": [
+      {
+        "type": "OfficalTruck",
+        "count": 8,
+        "capacity": 77,
+        "speed": 25
+      },
+
+      {
+        "type": "CLTruck",
+        "count": 12,
+        "capacity": 35,
+        "speed": 25
+      }
+    ]
+  },
+
+  "load_sites": [
+    {
+      "name": "LoadSite1",
+      "position": [1.0, 1.0],
+
+      "shovels": [
+        {
+          "name": "Shovel1",
+          "tons": 3.5,
+          "cycle_time": 1.5,
+          "position_offset": [0.01, 0.01]
+        },
+
+        {
+          "name": "Shovel2",
+          "tons": 3.5,
+          "cycle_time": 1.5,
+          "position_offset": [0.02, 0.02]
+        }
+      ],
+
+      "parkinglot": {
+        "position_offset": [0.0, 0.0],
+        "name": "LoadSite1ParkingLot"
+      }
+    },
+
+    {
+      "name": "LoadSite2",
+      "position": [2.0, 1.5],
+
+      "shovels": [
+        {
+          "name": "Shovel3",
+          "tons": 3.5,
+          "cycle_time": 1.5,
+          "position_offset": [0.01, 0.01]
+        },
+
+        {
+          "name": "Shovel4",
+          "tons": 3.5,
+          "cycle_time": 1.5,
+          "position_offset": [0.02, 0.02]
+        }
+      ],
+
+      "parkinglot": {
+        "position_offset": [0.0, 0.0],
+        "name": "LoadSite2ParkingLot"
+      }
+    }
+  ],
+
+  "dump_sites": [
+    {
+      "name": "DumpSite1",
+      "position": [3.0, 0.5],
+
+      "dumpers": [
+        {
+          "count": 4,
+          "cycle_time": 2.0,
+          "position_offset": [0.01, 0.01]
+        }
+      ],
+
+      "parkinglot": {
+        "position_offset": [0.0, 0.0],
+        "name": "DumpSite1ParkingLot"
+      }
+    }
+  ],
+
+  "road": {
+    "l2d_road_matrix": [
+      [5.0],
+      [6.5]
+    ],
+
+    "d2l_road_matrix": [
+      [5.0, 6.5]
+    ],
+
+    "charging_to_load_road_matrix": [
+      3.0,
+      4.0
+    ]
+  }
+}

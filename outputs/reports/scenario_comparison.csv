@@ -1,0 +1,7 @@
+scenario_name,route_id,predicted_congestion,predicted_travel_time_sec,dispatch_score,risk_level,dispatch_action
+Normal,Route B,0,28.65,69.95,MEDIUM,Proceed With Caution
+Heavy Rain,Route B,0,28.65,60.9,MEDIUM,Proceed With Caution
+High Wind,Route B,0,28.64,63.62,MEDIUM,Proceed With Caution
+Night Shift,Route B,0,28.69,69.92,MEDIUM,Proceed With Caution
+Extreme Terrain,Route B,1,28.64,49.42,HIGH,Use Alternative Route
+Worst Case,Route B,2,28.67,21.83,CRITICAL,Delay Dispatch

@@ -1,0 +1,88 @@
+{
+  "dataset_path": "d:\\KidecoDispatchAI\\data\\final\\training_master_augmented.csv",
+  "dataset_shape": [
+    12000,
+    36
+  ],
+  "classification": {
+    "features": [
+      "truck_id",
+      "truck_class",
+      "simulation_day",
+      "hour_of_day",
+      "is_day_shift",
+      "temperature_c",
+      "humidity_pct",
+      "rainfall_mm",
+      "wind_speed_mps",
+      "weather_code",
+      "weather_condition",
+      "road_wet_flag",
+      "road_length_m",
+      "speed_limit_kmh",
+      "elevation_gain_m",
+      "terrain_grade_pct",
+      "rolling_resistance",
+      "terrain_risk_score"
+    ],
+    "constant_cols": [
+      "route_road_id",
+      "route_from",
+      "route_to",
+      "road_type",
+      "weather_alert_flag",
+      "haul_road_flag",
+      "road_grade_pct",
+      "road_risk_score",
+      "intersection_flag",
+      "terrain_difficulty"
+    ],
+    "accuracy": 0.84,
+    "f1_macro": 0.8399212243435099
+  },
+  "regression": {
+    "features": [
+      "truck_id",
+      "truck_class",
+      "simulation_day",
+      "hour_of_day",
+      "is_day_shift",
+      "temperature_c",
+      "humidity_pct",
+      "rainfall_mm",
+      "wind_speed_mps",
+      "weather_code",
+      "weather_condition",
+      "road_wet_flag",
+      "road_length_m",
+      "speed_limit_kmh",
+      "elevation_gain_m",
+      "terrain_grade_pct",
+      "rolling_resistance",
+      "terrain_risk_score",
+      "delay_risk_score",
+      "queue_ratio",
+      "haul_ratio"
+    ],
+    "constant_cols": [
+      "route_road_id",
+      "route_from",
+      "route_to",
+      "road_type",
+      "weather_alert_flag",
+      "haul_road_flag",
+      "road_grade_pct",
+      "road_risk_score",
+      "intersection_flag",
+      "terrain_difficulty"
+    ],
+    "mae": 0.25002978837742146,
+    "rmse": 0.3140435846359105,
+    "r2": 0.9493872246689788
+  },
+  "notes": [
+    "Classification features intentionally exclude delay_risk_score, queue_ratio, and haul_ratio to reduce leakage-like similarity.",
+    "Regression features keep delay_risk_score, queue_ratio, and haul_ratio to improve signal strength.",
+    "This notebook is a baseline validation step, not final production performance."
+  ]
+}

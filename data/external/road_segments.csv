@@ -1,0 +1,7 @@
+road_id,from_location,to_location,road_type,road_length_m,speed_limit_kmh,haul_road_flag,source,grade_pct,intersection_flag,road_risk_score
+R_C2L_1,NorthPitMineChargingSite,LoadSite1,charging_to_load,3.0,25,1,openmines_config,2.1236203565420873,0,2.5618101782710436
+R_C2L_2,NorthPitMineChargingSite,LoadSite2,charging_to_load,4.0,25,1,openmines_config,3.8521429192297485,0,3.4260714596148745
+R_L2D_1_1,LoadSite1,DumpSite1,load_to_dump,5.0,25,1,openmines_config,5.606690070459253,0,4.3033450352296265
+R_L2D_2_1,LoadSite2,DumpSite1,load_to_dump,6.5,25,1,openmines_config,6.248435466776273,0,4.624217733388137
+R_D2L_1_1,DumpSite1,LoadSite1,dump_to_load,5.0,25,1,openmines_config,2.1235069657748147,0,2.5617534828874073
+R_D2L_1_2,DumpSite1,LoadSite2,dump_to_load,6.5,25,1,openmines_config,7.819459112971966,0,5.409729556485983
