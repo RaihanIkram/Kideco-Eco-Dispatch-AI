@@ -3,6 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+<<<<<<< HEAD
 
 # Models
 *.joblib
@@ -21,6 +22,8 @@ data/processed/
 __pycache__/
 *.pyc
 
+=======
+>>>>>>> origin/main
 # C extensions
 *.so
 
